@@ -1,0 +1,5 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+langchain-core==0.2.38
+langchain-openai==0.1.25
+pydantic==2.9.2

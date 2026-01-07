@@ -1,0 +1,15 @@
+# --- Python Backend ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+.DS_Store
+
+# --- Flutter fronted_flutter ---
+/fronted_flutter/build/
+/fronted_flutter/.dart_tool/
+/fronted_flutter/.flutter-plugins
+/fronted_flutter/.flutter-plugins-dependencies
+/fronted_flutter/.pub/
+/fronted_flutter/pubspec.lock
